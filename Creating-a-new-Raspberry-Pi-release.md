@@ -1,8 +1,8 @@
 # How to create a new Raspberry Pi release to upload to the Github Release page
 
 There are two methods, manual and automatic (via a script):
-[Manual](#method-1-manual)
-[Automatic](#method-2-automatic)
+# [Manual](#method-1-manual)
+# [Automatic](#method-2-automatic)
 
 ## Method 1 (manual)
 1. Take a Linux machine or (virtual) DietPi.
