@@ -1,6 +1,6 @@
 # How to create a new Raspberry Pi release to upload to the Github Release page
 
-There are two methods, manual and automatic (via a script):
+There are two methods, manually and automaticly (via a script):
 * [Manually (method 1)](#method-1-manual)
 * [Automaticly by using a script (method 2)](#method-2-automatic)
 
