@@ -4,7 +4,6 @@ There are two methods, manual and automatic (via a script):
 * [Manually (method 1)](#method-1-manual)
 * [Automaticly by using a script (method 2)](#method-2-automatic)
 
-<break>
 ***
 
 ## Method 1 (manual)
