@@ -29,7 +29,7 @@ There are two methods, manual and automatic (via a script):
 
 
 ## Method 2 (automatic)
-`#!/bin/bash
+``#!/bin/bash
 
 # Step 1: Download latest DietPi image for Raspberry Pi
 cd /tmp
@@ -55,4 +55,4 @@ cp dietpi.txt /mnt/dietpi_img
 umount /mnt/dietpi_img
 
 # Step 6: Zip the .img file using a normal zip (to make it easy for our Windows users) and with maximum compression
-zip -9 DietPi_RPi-ARMv8-Bookworm_compressed.zip DietPi_RPi-ARMv8-Bookworm.img`
+zip -9 DietPi_RPi-ARMv8-Bookworm_compressed.zip DietPi_RPi-ARMv8-Bookworm.img``
