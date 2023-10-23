@@ -8,7 +8,7 @@ There are two methods, manual and automatic (via a script):
 1. Take a Linux machine or (virtual) DietPi.
 2. Install a Desktop environment like LXDE (dietpi-software and select install software: LXDE: ultra lightweight desktop)
 3. Install gnome-disk-utility using:
-```bash
+  ```bash
 apt-get install gnome-disk-utility -y
 ```
 4. Download the Latest DietPi image for Raspberry Pi systems, using:
