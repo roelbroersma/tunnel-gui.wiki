@@ -31,7 +31,8 @@ cd /tmp
 ```
 8. Start the Desktop environment on a machine which has a monitor connected (or a Hyper-V console window) using the command:
 ```bash
-startx```
+startx
+```
 9. Start the Gnome disk utility, by opening a Terminal and type:
 ```bash
 gnome-disks
