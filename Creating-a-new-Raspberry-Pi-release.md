@@ -24,6 +24,7 @@ There are two methods, manual and automatic (via a script):
 13. Go back to the gnome-disk-utility and click the STOP button to stop mounting the FAT partition.
 14. Now click the MINUS button in the top bar to DETACH the .img file.
 15. Go to a terminal and zip the .img file using a normal .zip utility (this is more friendly for our Windows users):
+
 `cd /tmp
 zip -9 -o dietpi_image_output_file.zip DietPi_RPi-ARMv8-Bookworm.img`
 
