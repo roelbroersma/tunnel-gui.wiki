@@ -5,6 +5,7 @@ There are two methods, manual and automatic (via a script):
 * [Automaticly by using a script (method 2)](#method-2-automatic)
 
 <break>
+***
 
 ## Method 1 (manual)
 1. Take a Linux machine or (virtual) DietPi.
