@@ -14,8 +14,8 @@ There are two methods, manual and automatic (via a script):
 5. Download the latest dietpi.txt from the Tunnel Gui Project: `wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/dietpi.txt`
 6. Install 7zip: `apt-get install 7zip`
 7. Extract the downloaded zipfile:
-   `cd /tmp
-    7zr x /tmp/DietPi_RPi-ARMv8-Bookworm.img.xz` 
+   `cd /tmp`
+    `7zr x /tmp/DietPi_RPi-ARMv8-Bookworm.img.xz` 
 8. Start the Desktop environment on a machine which has a monitor connected (or a Hyper-V console window) using the command: `startx`
 9. Start the Gnome disk utility, open a Terminal and type: `gnome-disks`
 10. Click the Hamburger Menu and click 'Attach Disk Image... (.iso, .img)', now select the unpacked .img file at /tmp/DietPi_RPi-ARMv8-Bookworm.img and **make sure to unclick Set up read-only loop device!**
@@ -24,9 +24,8 @@ There are two methods, manual and automatic (via a script):
 13. Go back to the gnome-disk-utility and click the STOP button to stop mounting the FAT partition.
 14. Now click the MINUS button in the top bar to DETACH the .img file.
 15. Go to a terminal and zip the .img file using a normal .zip utility (this is more friendly for our Windows users):
-
-`cd /tmp
-zip -9 -o dietpi_image_output_file.zip DietPi_RPi-ARMv8-Bookworm.img`
+`cd /tmp`
+`zip -9 -o dietpi_image_output_file.zip DietPi_RPi-ARMv8-Bookworm.img`
 
 
 ## Method 2 (automatic)
