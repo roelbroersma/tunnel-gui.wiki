@@ -1,5 +1,10 @@
 # How to create a new Raspberry Pi release to upload to the Github Release page
 
+There are two methods, manual and automatic (via a script):
+[Manual](#method-1-manual)
+[Automatic](#method-2-automatic)
+
+## Method 1 (manual)
 1. Take a Linux machine or (virtual) DietPi.
 2. Install a Desktop environment like LXDE (dietpi-software and select install software: LXDE: ultra lightweight desktop)
 3. Install gnome-disk-utility using: `apt-get install gnome-disk-utility -y`
@@ -23,5 +28,31 @@
 zip -9 -o dietpi_image_output_file.zip DietPi_RPi-ARMv8-Bookworm.img`
 
 
+## Method 2 (automatic)
+`#!/bin/bash
 
-This is currently a manual process but we should be able to script it so we can do it with one command-line and don't need the Desktop environment at all :)
+# Step 1: Download latest DietPi image for Raspberry Pi
+cd /tmp
+wget https://dietpi.com/downloads/images/DietPi_RPi-ARMv8-Bookworm.img.xz
+
+# Stap 2: Unpack the .xz so we have our .img file
+unxz DietPi_RPi-ARMv8-Bookworm.img.xz
+
+# Step 3: Calculate the Offset and mount the .img file
+# Use Fdisk to see the START sector of the first image
+offset=$(fdisk -lu DietPi_RPi-ARMv8-Bookworm.img | grep 'img1' | awk '{print $3}')
+# Multiply this with the sector size of 512 bytes:
+offset=$((offset * 512))
+# Create the mount folder and mount
+mkdir -p /mnt/dietpi_img
+mount -o loop,offset=${offset} DietPi_RPi-ARMv8-Bookworm.img /mnt/dietpi_img
+
+# Step 4: Download and replace the dietpi.txt file
+wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/dietpi/dietpi.txt
+cp dietpi.txt /mnt/dietpi_img
+
+# Step 5: Unmount
+umount /mnt/dietpi_img
+
+# Step 6: Zip the .img file using a normal zip (to make it easy for our Windows users) and with maximum compression
+zip -9 DietPi_RPi-ARMv8-Bookworm_compressed.zip DietPi_RPi-ARMv8-Bookworm.img`
