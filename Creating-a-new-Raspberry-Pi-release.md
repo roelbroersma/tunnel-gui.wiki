@@ -9,11 +9,13 @@ There are two methods, manual and automatic (via a script):
 2. Install a Desktop environment like LXDE (dietpi-software and select install software: LXDE: ultra lightweight desktop)
 3. Install gnome-disk-utility using:
 ```bash
-apt-get install gnome-disk-utility -y```
+apt-get install gnome-disk-utility -y
+```
 4. Download the Latest DietPi image for Raspberry Pi systems, using:
 ```bash
 cd /tmp
-wget https://dietpi.com/downloads/images/DietPi_RPi-ARMv8-Bookworm.img.xz -o /tmp/dietpi.img.7z```
+wget https://dietpi.com/downloads/images/DietPi_RPi-ARMv8-Bookworm.img.xz -o /tmp/dietpi.img.7z
+```
 5. Download the latest dietpi.txt from the Tunnel Gui Project:
 ```bash
 wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/dietpi.txt```
