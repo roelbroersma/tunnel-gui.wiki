@@ -20,7 +20,7 @@ wget https://dietpi.com/downloads/images/DietPi_RPi-ARMv8-Bookworm.img.xz -o /tm
 ```
 5. Download the latest dietpi.txt from the Tunnel Gui Project:
 ```bash
-wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/dietpi.txt
+wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/install/dietpi/dietpi.txt
 ```
 6. Install 7zip:
 ```bash
@@ -72,7 +72,7 @@ mkdir -p /mnt/dietpi_img
 mount -o loop,offset=${offset} DietPi_RPi-ARMv8-Bookworm.img /mnt/dietpi_img
 
 # Step 4: Download and replace the dietpi.txt file
-wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/dietpi/dietpi.txt
+wget https://raw.githubusercontent.com/roelbroersma/tunnel-gui/main/install/dietpi/dietpi.txt
 cp dietpi.txt /mnt/dietpi_img
 
 # Step 5: Unmount
